@@ -9,3 +9,9 @@ https://www.youtube.com/watch?v=ag9dCZWcQtQ
 
 Turkish (Thanks [Mustafa Akyüz](https://www.youtube.com/channel/UCqmdjQyv27sbyrAB8UsZtMQ))  
 https://www.youtube.com/watch?v=P5hPYdql4q8
+
+English (Thanks [ServerMiner](https://www.youtube.com/channel/UCmK95YYh_5uRqSfopXhUNLQ))  
+https://www.youtube.com/watch?v=bpg16C4VARM
+
+Chinese (Thanks [Openser Tk](https://www.youtube.com/channel/UC4te_2tY3_hKf7benbgUAug))  
+https://www.youtube.com/watch?v=yS7deemXxhM
