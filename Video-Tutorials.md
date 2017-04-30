@@ -15,3 +15,6 @@ https://www.youtube.com/watch?v=bpg16C4VARM
 
 Chinese (Thanks [Openser Tk](https://www.youtube.com/channel/UC4te_2tY3_hKf7benbgUAug))  
 https://www.youtube.com/watch?v=yS7deemXxhM
+
+Thai (Thanks [VictoryCast](https://www.youtube.com/channel/UCWv0eMdDlFAi_FczRHGp9Rg))  
+https://www.youtube.com/watch?v=sOUpVkfqUHI
