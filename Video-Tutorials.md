@@ -18,3 +18,6 @@ https://www.youtube.com/watch?v=yS7deemXxhM
 
 Thai (Thanks [VictoryCast](https://www.youtube.com/channel/UCWv0eMdDlFAi_FczRHGp9Rg))  
 https://www.youtube.com/watch?v=sOUpVkfqUHI
+
+Russian (Thanks [Art Iw](https://www.youtube.com/channel/UCbFqmZxyHUZVxy4zySXmFiQ))  
+https://www.youtube.com/watch?v=rxj9-RxIi4w
