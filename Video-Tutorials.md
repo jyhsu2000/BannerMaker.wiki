@@ -1,7 +1,7 @@
 English (Thanks for [Numero Uno](https://www.youtube.com/user/ImNumeroUnoBaby))  
 https://www.youtube.com/watch?v=zicII-GUjKQ
 
-Spanish (Thanks [Dev-Ismati5](http://www.spigotmc.org/members/dev-ismati5.63087/))(Removed)  
+Spanish (Thanks [Dev-Ismati5](http://www.spigotmc.org/members/dev-ismati5.63087/))  
 https://www.youtube.com/watch?v=rYt2GLW9Ddc
 
 Spanish (Thanks [Maximiliano](https://www.spigotmc.org/members/maximiliano.21222/))  
